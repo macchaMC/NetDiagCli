@@ -34,9 +34,9 @@ NetDiagCli は、Web閲覧や動画読み込み、大容量ダウンロードが
 
 ■ 通信先仕様および従量課金回線に関する注意事項
 ・本ツールは実測診断のため、以下の外部サーバーへ通信を行います。
-  1. Cloudflare（1.1.1.1 / https://cloudflare.com）：Ping計測、DNS応答計測、
+  1. Cloudflare(1.1.1.1 / https://cloudflare.com)：Ping計測、DNS応答計測、
      および実効速度・バッファブロート計測（合計 約15MB〜25MB程度のHTTPSダウンロード）
-  2. Google（8.8.8.8 / www.google.com）：TLSハンドシェイクおよび証明書検証計測
+  2. Google(8.8.8.8 / www.google.com)：TLSハンドシェイクおよび証明書検証計測
 ・1回のフル診断あたり約15MB〜25MBのデータ通信が発生します。モバイル回線や
   従量課金制のネットワーク環境で実行する際はデータ通信量にご注意ください。
 
